@@ -1,0 +1,9 @@
+After opening this Recruitment Pipeline folder in VS Code:
+
+First activate the ENV using command: .venv\Scripts\sctivate
+
+Then return to main directory using command: cd recruitment_pipeline
+
+Then run only the streamlit file using command: python -m streamlit run recruitment_streamlit.py
+
+And then test with the Testing Documents of JD & Resume

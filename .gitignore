@@ -1,0 +1,32 @@
+# Environments
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest / DeepEval
+.pytest_cache/
+.deepeval/
+report_output.txt
+pyflakes_out.txt
+
+# VS Code
+.vscode/
+
+# PDFs and sample outputs
+*.pdf
+# (unless you want to commit sample files, you can modify this)
+# !sample_jd.pdf
+# !sample_resume.pdf
+
+# OS generated files
+.DS_Store
+Thumbs.db
